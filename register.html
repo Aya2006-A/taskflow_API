@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <title>إنشاء حساب</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="overlay">
+            <div class="container">
+                <h1>إنشاء حساب</h1>
+                <form action="register.php" method="POST">
+                    <div class="input-box">
+                        <input type="text" name="username" placeholder="اسم المستخدم" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" name="password" placeholder="كلمة المرور" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" name="confirm_password" placeholder="تأكيد كلمة المرور" required>
+                    </div>
+                    <button type="submit">إنشاء حساب</button>
+
+                </form>
+                <p class="link">لديك حساب؟ <a href="login.html">تسجيل الدخول</a></p>
+            </div>
+        </div>
+    </body>
+</html>

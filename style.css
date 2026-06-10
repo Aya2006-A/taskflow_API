@@ -1,0 +1,187 @@
+
+:root {
+    --main-color: #555;
+    --bg-light: rgba(255, 255, 255, 0.95);
+    --bg-dark: #1e1e1e;
+    --text-color: #333;
+    --radius: 12px;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background: url('background.jpg') no-repeat center/cover;
+    height: 100vh;
+    transition: 0.3s;
+  
+}
+
+
+body.dark {
+    background: #111;
+    color: white;
+}
+
+.dark .container {
+    background: #2a2a2a;
+}
+
+.dark input {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+
+.overlay {
+    background: rgba(0,0,0,0.5);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 320px;
+    text-align: center;
+    background: var(--bg-light);
+    padding: 25px;
+    border-radius: var(--radius);
+    animation: fadeIn 0.6s ease;
+    transition: 0.3s;
+    
+}
+
+
+@keyframes fadeIn {
+    from {opacity:0; transform:translateY(20px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+
+h1 { margin-bottom: 10px; }
+
+.slogan {
+    color: gray;
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+
+.input-box {
+    position: relative;
+    margin: 10px 0;
+}
+
+.input-box i {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: gray;
+}
+
+.input-box input {
+    width: 75%;
+    padding: 10px 35px 10px 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+
+input:focus {
+    outline: none;
+    border: 1px solid #555;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+
+button {
+    width: 50%;
+    padding: 10px;
+    background: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.05);
+    background: #444;
+}
+
+
+.link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+
+.tasks { margin-top: 20px; }
+
+.task {
+    background: #f5f5f5;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.task button {
+    width: auto;
+    padding: 5px 10px;
+    margin-left: 5px;
+}
+
+.done { background: green; }
+.delete { background: red; }
+
+
+.filters button {
+    width: auto;
+    margin: 5px;
+}
+
+#emptyMessage {
+    color: gray;
+    font-style: italic;
+}
+
+.done-task {
+    background: #d4edda;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+
+body.dark .task {
+    background: #3a3a3a;
+    color: white;
+}
+
+body.dark .done-task {
+    background: #2e7d32;
+    color: white;
+}
+
+
+body.dark button {
+    background: #444;
+}
+
+body.dark button:hover {
+    background: #666;
+}
+
+
+body.dark .slogan {
+    color: #bbb;
+}
